@@ -1,0 +1,47 @@
+brooklyn@server:~/k6$ k6 run -e BASE_URL='http://192.168.0.183:8080' -e SCENARIO=databaseProduct basic-load.js
+
+         /\      Grafana   /‾‾/
+    /\  /  \     |\  __   /  /
+   /  \/    \    | |/ /  /   ‾‾\
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/
+
+     execution: local
+        script: basic-load.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 10000 max VUs, 1m0s max duration (incl. graceful stop):
+              * databaseProduct: 8000.00 iterations/s for 30s (maxVUs: 1000-10000, gracefulStop: 30s)
+
+
+
+  █ TOTAL RESULTS
+
+    checks_total.......: 229091  7635.284595/s
+    checks_succeeded...: 100.00% 229091 out of 229091
+    checks_failed......: 0.00%   0 out of 229091
+
+    ✓ 200
+
+    HTTP
+    http_req_duration..............: avg=54.03ms min=600.21µs med=929.1µs max=2.3s p(90)=270.5ms  p(95)=371.83ms
+      { expected_response:true }...: avg=54.03ms min=600.21µs med=929.1µs max=2.3s p(90)=270.5ms  p(95)=371.83ms
+    http_req_failed................: 0.00%  0 out of 229091
+    http_reqs......................: 229091 7635.284595/s
+
+    EXECUTION
+    dropped_iterations.............: 10906  363.481821/s
+    iteration_duration.............: avg=54.12ms min=676.34µs med=1.01ms  max=2.3s p(90)=270.58ms p(95)=371.96ms
+    iterations.....................: 229091 7635.284595/s
+    vus............................: 6      min=6           max=2990
+    vus_max........................: 3002   min=1736        max=3002
+
+    NETWORK
+    data_received..................: 60 MB  2.0 MB/s
+    data_sent......................: 23 MB  763 kB/s
+
+
+
+
+running (0m30.0s), 00000/03002 VUs, 229091 complete and 0 interrupted iterations
+databaseProduct ✓ [======================================] 00000/03002 VUs  30s  8000.00 iters/s

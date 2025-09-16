@@ -1,0 +1,770 @@
+🔑 [Run 1/10] Dropping caches (root)...
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+2025-08-14T13:13:43.056+02:00  INFO 21126 --- [spring] [           main] de.friedrichjan.spring.Application       : Starting AOT-processed Application using Java 24.0.1 with PID 21126 (/media/Data/Seafile/Dokumente/Fernuni Hagen/Fakultät für Mathematik und Informatik/Masterarbeit/code/spring/target_native_default/spring started by brooklyn in /media/Data/Seafile/Dokumente/Fernuni Hagen/Fakultät für Mathematik und Informatik/Masterarbeit/code/spring/messungen)
+2025-08-14T13:13:43.057+02:00  INFO 21126 --- [spring] [           main] de.friedrichjan.spring.Application       : No active profile set, falling back to 1 default profile: "default"
+2025-08-14T13:13:43.139+02:00  INFO 21126 --- [spring] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-14T13:13:43.149+02:00  INFO 21126 --- [spring] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-14T13:13:43.149+02:00  INFO 21126 --- [spring] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-14T13:13:43.170+02:00  INFO 21126 --- [spring] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-14T13:13:43.170+02:00  INFO 21126 --- [spring] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 113 ms
+2025-08-14T13:13:43.210+02:00  INFO 21126 --- [spring] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-14T13:13:43.225+02:00  INFO 21126 --- [spring] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.mariadb.jdbc.Connection@2afc0f08
+2025-08-14T13:13:43.226+02:00  INFO 21126 --- [spring] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-14T13:13:43.234+02:00  INFO 21126 --- [spring] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-14T13:13:43.247+02:00  INFO 21126 --- [spring] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-08-14T13:13:43.258+02:00  INFO 21126 --- [spring] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-14T13:13:43.282+02:00  WARN 21126 --- [spring] [           main] org.hibernate.orm.deprecation            : HHH90000025: MariaDBDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-14T13:13:43.283+02:00  INFO 21126 --- [spring] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 11.7.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-08-14T13:13:43.344+02:00  INFO 21126 --- [spring] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-14T13:13:43.344+02:00  INFO 21126 --- [spring] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-14T13:13:43.402+02:00  INFO 21126 --- [spring] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-14T13:13:43.430+02:00  INFO 21126 --- [spring] [           main] de.friedrichjan.spring.Application       : Started Application in 0.476 seconds (process running for 0.645)
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: ../../k6/single-request.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 1 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+2025-08-14T13:13:45.208+02:00  INFO 21126 --- [spring] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-14T13:13:45.208+02:00  INFO 21126 --- [spring] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-14T13:13:45.209+02:00  INFO 21126 --- [spring] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=10.55ms min=10.55ms med=10.55ms max=10.55ms p(90)=10.55ms p(95)=10.55ms
+      { expected_response:true }...: avg=10.55ms min=10.55ms med=10.55ms max=10.55ms p(90)=10.55ms p(95)=10.55ms
+    http_req_failed................: 0.00% 0 out of 1
+    http_reqs......................: 1     74.392347/s
+
+    EXECUTION
+    iteration_duration.............: avg=12.97ms min=12.97ms med=12.97ms max=12.97ms p(90)=12.97ms p(95)=12.97ms
+    iterations.....................: 1     74.392347/s
+
+    NETWORK
+    data_received..................: 226 B 17 kB/s
+    data_sent......................: 89 B  6.6 kB/s
+
+
+
+
+running (00m00.0s), 0/1 VUs, 1 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.0s/10m0s  1/1 shared iters
+🔑 [Run 2/10] Dropping caches (root)...
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+2025-08-14T13:13:46.995+02:00  INFO 21192 --- [spring] [           main] de.friedrichjan.spring.Application       : Starting AOT-processed Application using Java 24.0.1 with PID 21192 (/media/Data/Seafile/Dokumente/Fernuni Hagen/Fakultät für Mathematik und Informatik/Masterarbeit/code/spring/target_native_default/spring started by brooklyn in /media/Data/Seafile/Dokumente/Fernuni Hagen/Fakultät für Mathematik und Informatik/Masterarbeit/code/spring/messungen)
+2025-08-14T13:13:46.996+02:00  INFO 21192 --- [spring] [           main] de.friedrichjan.spring.Application       : No active profile set, falling back to 1 default profile: "default"
+2025-08-14T13:13:47.071+02:00  INFO 21192 --- [spring] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-14T13:13:47.078+02:00  INFO 21192 --- [spring] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-14T13:13:47.078+02:00  INFO 21192 --- [spring] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-14T13:13:47.101+02:00  INFO 21192 --- [spring] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-14T13:13:47.101+02:00  INFO 21192 --- [spring] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 105 ms
+2025-08-14T13:13:47.135+02:00  INFO 21192 --- [spring] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-14T13:13:47.150+02:00  INFO 21192 --- [spring] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.mariadb.jdbc.Connection@7f6bd197
+2025-08-14T13:13:47.151+02:00  INFO 21192 --- [spring] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-14T13:13:47.158+02:00  INFO 21192 --- [spring] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-14T13:13:47.170+02:00  INFO 21192 --- [spring] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-08-14T13:13:47.180+02:00  INFO 21192 --- [spring] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-14T13:13:47.205+02:00  WARN 21192 --- [spring] [           main] org.hibernate.orm.deprecation            : HHH90000025: MariaDBDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-14T13:13:47.207+02:00  INFO 21192 --- [spring] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 11.7.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-08-14T13:13:47.267+02:00  INFO 21192 --- [spring] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-14T13:13:47.267+02:00  INFO 21192 --- [spring] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-14T13:13:47.309+02:00  INFO 21192 --- [spring] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-14T13:13:47.336+02:00  INFO 21192 --- [spring] [           main] de.friedrichjan.spring.Application       : Started Application in 0.441 seconds (process running for 0.611)
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: ../../k6/single-request.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 1 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+2025-08-14T13:13:49.338+02:00  INFO 21192 --- [spring] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-14T13:13:49.338+02:00  INFO 21192 --- [spring] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-14T13:13:49.338+02:00  INFO 21192 --- [spring] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=12.57ms min=12.57ms med=12.57ms max=12.57ms p(90)=12.57ms p(95)=12.57ms
+      { expected_response:true }...: avg=12.57ms min=12.57ms med=12.57ms max=12.57ms p(90)=12.57ms p(95)=12.57ms
+    http_req_failed................: 0.00% 0 out of 1
+    http_reqs......................: 1     53.361235/s
+
+    EXECUTION
+    iteration_duration.............: avg=15.64ms min=15.64ms med=15.64ms max=15.64ms p(90)=15.64ms p(95)=15.64ms
+    iterations.....................: 1     53.361235/s
+
+    NETWORK
+    data_received..................: 226 B 12 kB/s
+    data_sent......................: 89 B  4.7 kB/s
+
+
+
+
+running (00m00.0s), 0/1 VUs, 1 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.0s/10m0s  1/1 shared iters
+🔑 [Run 3/10] Dropping caches (root)...
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+2025-08-14T13:13:51.072+02:00  INFO 21247 --- [spring] [           main] de.friedrichjan.spring.Application       : Starting AOT-processed Application using Java 24.0.1 with PID 21247 (/media/Data/Seafile/Dokumente/Fernuni Hagen/Fakultät für Mathematik und Informatik/Masterarbeit/code/spring/target_native_default/spring started by brooklyn in /media/Data/Seafile/Dokumente/Fernuni Hagen/Fakultät für Mathematik und Informatik/Masterarbeit/code/spring/messungen)
+2025-08-14T13:13:51.073+02:00  INFO 21247 --- [spring] [           main] de.friedrichjan.spring.Application       : No active profile set, falling back to 1 default profile: "default"
+2025-08-14T13:13:51.151+02:00  INFO 21247 --- [spring] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-14T13:13:51.159+02:00  INFO 21247 --- [spring] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-14T13:13:51.159+02:00  INFO 21247 --- [spring] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-14T13:13:51.176+02:00  INFO 21247 --- [spring] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-14T13:13:51.176+02:00  INFO 21247 --- [spring] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 103 ms
+2025-08-14T13:13:51.216+02:00  INFO 21247 --- [spring] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-14T13:13:51.230+02:00  INFO 21247 --- [spring] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.mariadb.jdbc.Connection@3b6b0903
+2025-08-14T13:13:51.231+02:00  INFO 21247 --- [spring] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-14T13:13:51.238+02:00  INFO 21247 --- [spring] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-14T13:13:51.251+02:00  INFO 21247 --- [spring] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-08-14T13:13:51.261+02:00  INFO 21247 --- [spring] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-14T13:13:51.290+02:00  WARN 21247 --- [spring] [           main] org.hibernate.orm.deprecation            : HHH90000025: MariaDBDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-14T13:13:51.291+02:00  INFO 21247 --- [spring] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 11.7.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-08-14T13:13:51.353+02:00  INFO 21247 --- [spring] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-14T13:13:51.353+02:00  INFO 21247 --- [spring] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-14T13:13:51.432+02:00  INFO 21247 --- [spring] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-14T13:13:51.432+02:00  INFO 21247 --- [spring] [           main] de.friedrichjan.spring.Application       : Started Application in 0.462 seconds (process running for 0.631)
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: ../../k6/single-request.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 1 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+2025-08-14T13:13:53.123+02:00  INFO 21247 --- [spring] [nio-8080-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-14T13:13:53.123+02:00  INFO 21247 --- [spring] [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-14T13:13:53.123+02:00  INFO 21247 --- [spring] [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=11.29ms min=11.29ms med=11.29ms max=11.29ms p(90)=11.29ms p(95)=11.29ms
+      { expected_response:true }...: avg=11.29ms min=11.29ms med=11.29ms max=11.29ms p(90)=11.29ms p(95)=11.29ms
+    http_req_failed................: 0.00% 0 out of 1
+    http_reqs......................: 1     70.228196/s
+
+    EXECUTION
+    iteration_duration.............: avg=13.8ms  min=13.8ms  med=13.8ms  max=13.8ms  p(90)=13.8ms  p(95)=13.8ms 
+    iterations.....................: 1     70.228196/s
+
+    NETWORK
+    data_received..................: 226 B 16 kB/s
+    data_sent......................: 89 B  6.3 kB/s
+
+
+
+
+running (00m00.0s), 0/1 VUs, 1 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.0s/10m0s  1/1 shared iters
+🔑 [Run 4/10] Dropping caches (root)...
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+2025-08-14T13:13:55.045+02:00  INFO 21303 --- [spring] [           main] de.friedrichjan.spring.Application       : Starting AOT-processed Application using Java 24.0.1 with PID 21303 (/media/Data/Seafile/Dokumente/Fernuni Hagen/Fakultät für Mathematik und Informatik/Masterarbeit/code/spring/target_native_default/spring started by brooklyn in /media/Data/Seafile/Dokumente/Fernuni Hagen/Fakultät für Mathematik und Informatik/Masterarbeit/code/spring/messungen)
+2025-08-14T13:13:55.046+02:00  INFO 21303 --- [spring] [           main] de.friedrichjan.spring.Application       : No active profile set, falling back to 1 default profile: "default"
+2025-08-14T13:13:55.134+02:00  INFO 21303 --- [spring] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-14T13:13:55.142+02:00  INFO 21303 --- [spring] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-14T13:13:55.142+02:00  INFO 21303 --- [spring] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-14T13:13:55.162+02:00  INFO 21303 --- [spring] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-14T13:13:55.162+02:00  INFO 21303 --- [spring] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 116 ms
+2025-08-14T13:13:55.198+02:00  INFO 21303 --- [spring] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-14T13:13:55.213+02:00  INFO 21303 --- [spring] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.mariadb.jdbc.Connection@5c708822
+2025-08-14T13:13:55.214+02:00  INFO 21303 --- [spring] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-14T13:13:55.222+02:00  INFO 21303 --- [spring] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-14T13:13:55.235+02:00  INFO 21303 --- [spring] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-08-14T13:13:55.245+02:00  INFO 21303 --- [spring] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-14T13:13:55.272+02:00  WARN 21303 --- [spring] [           main] org.hibernate.orm.deprecation            : HHH90000025: MariaDBDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-14T13:13:55.274+02:00  INFO 21303 --- [spring] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 11.7.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-08-14T13:13:55.339+02:00  INFO 21303 --- [spring] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-14T13:13:55.340+02:00  INFO 21303 --- [spring] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-14T13:13:55.381+02:00  INFO 21303 --- [spring] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-14T13:13:55.409+02:00  INFO 21303 --- [spring] [           main] de.friedrichjan.spring.Application       : Started Application in 0.466 seconds (process running for 0.634)
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: ../../k6/single-request.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 1 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+2025-08-14T13:13:57.108+02:00  INFO 21303 --- [spring] [nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-14T13:13:57.108+02:00  INFO 21303 --- [spring] [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-14T13:13:57.109+02:00  INFO 21303 --- [spring] [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=11.18ms min=11.18ms med=11.18ms max=11.18ms p(90)=11.18ms p(95)=11.18ms
+      { expected_response:true }...: avg=11.18ms min=11.18ms med=11.18ms max=11.18ms p(90)=11.18ms p(95)=11.18ms
+    http_req_failed................: 0.00% 0 out of 1
+    http_reqs......................: 1     72.491115/s
+
+    EXECUTION
+    iteration_duration.............: avg=13.28ms min=13.28ms med=13.28ms max=13.28ms p(90)=13.28ms p(95)=13.28ms
+    iterations.....................: 1     72.491115/s
+
+    NETWORK
+    data_received..................: 226 B 16 kB/s
+    data_sent......................: 89 B  6.5 kB/s
+
+
+
+
+running (00m00.0s), 0/1 VUs, 1 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.0s/10m0s  1/1 shared iters
+🔑 [Run 5/10] Dropping caches (root)...
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+2025-08-14T13:13:58.839+02:00  INFO 21371 --- [spring] [           main] de.friedrichjan.spring.Application       : Starting AOT-processed Application using Java 24.0.1 with PID 21371 (/media/Data/Seafile/Dokumente/Fernuni Hagen/Fakultät für Mathematik und Informatik/Masterarbeit/code/spring/target_native_default/spring started by brooklyn in /media/Data/Seafile/Dokumente/Fernuni Hagen/Fakultät für Mathematik und Informatik/Masterarbeit/code/spring/messungen)
+2025-08-14T13:13:58.839+02:00  INFO 21371 --- [spring] [           main] de.friedrichjan.spring.Application       : No active profile set, falling back to 1 default profile: "default"
+2025-08-14T13:13:58.918+02:00  INFO 21371 --- [spring] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-14T13:13:58.925+02:00  INFO 21371 --- [spring] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-14T13:13:58.925+02:00  INFO 21371 --- [spring] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-14T13:13:58.948+02:00  INFO 21371 --- [spring] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-14T13:13:58.948+02:00  INFO 21371 --- [spring] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 108 ms
+2025-08-14T13:13:58.982+02:00  INFO 21371 --- [spring] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-14T13:13:58.998+02:00  INFO 21371 --- [spring] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.mariadb.jdbc.Connection@498d0c2a
+2025-08-14T13:13:58.999+02:00  INFO 21371 --- [spring] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-14T13:13:59.006+02:00  INFO 21371 --- [spring] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-14T13:13:59.018+02:00  INFO 21371 --- [spring] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-08-14T13:13:59.028+02:00  INFO 21371 --- [spring] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-14T13:13:59.051+02:00  WARN 21371 --- [spring] [           main] org.hibernate.orm.deprecation            : HHH90000025: MariaDBDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-14T13:13:59.052+02:00  INFO 21371 --- [spring] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 11.7.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-08-14T13:13:59.114+02:00  INFO 21371 --- [spring] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-14T13:13:59.114+02:00  INFO 21371 --- [spring] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-14T13:13:59.198+02:00  INFO 21371 --- [spring] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-14T13:13:59.199+02:00  INFO 21371 --- [spring] [           main] de.friedrichjan.spring.Application       : Started Application in 0.462 seconds (process running for 0.632)
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: ../../k6/single-request.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 1 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+2025-08-14T13:14:00.885+02:00  INFO 21371 --- [spring] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-14T13:14:00.885+02:00  INFO 21371 --- [spring] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-14T13:14:00.885+02:00  INFO 21371 --- [spring] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=12.16ms min=12.16ms med=12.16ms max=12.16ms p(90)=12.16ms p(95)=12.16ms
+      { expected_response:true }...: avg=12.16ms min=12.16ms med=12.16ms max=12.16ms p(90)=12.16ms p(95)=12.16ms
+    http_req_failed................: 0.00% 0 out of 1
+    http_reqs......................: 1     69.851933/s
+
+    EXECUTION
+    iteration_duration.............: avg=13.83ms min=13.83ms med=13.83ms max=13.83ms p(90)=13.83ms p(95)=13.83ms
+    iterations.....................: 1     69.851933/s
+
+    NETWORK
+    data_received..................: 226 B 16 kB/s
+    data_sent......................: 89 B  6.2 kB/s
+
+
+
+
+running (00m00.0s), 0/1 VUs, 1 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.0s/10m0s  1/1 shared iters
+🔑 [Run 6/10] Dropping caches (root)...
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+2025-08-14T13:14:02.662+02:00  INFO 21426 --- [spring] [           main] de.friedrichjan.spring.Application       : Starting AOT-processed Application using Java 24.0.1 with PID 21426 (/media/Data/Seafile/Dokumente/Fernuni Hagen/Fakultät für Mathematik und Informatik/Masterarbeit/code/spring/target_native_default/spring started by brooklyn in /media/Data/Seafile/Dokumente/Fernuni Hagen/Fakultät für Mathematik und Informatik/Masterarbeit/code/spring/messungen)
+2025-08-14T13:14:02.662+02:00  INFO 21426 --- [spring] [           main] de.friedrichjan.spring.Application       : No active profile set, falling back to 1 default profile: "default"
+2025-08-14T13:14:02.741+02:00  INFO 21426 --- [spring] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-14T13:14:02.750+02:00  INFO 21426 --- [spring] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-14T13:14:02.750+02:00  INFO 21426 --- [spring] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-14T13:14:02.770+02:00  INFO 21426 --- [spring] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-14T13:14:02.770+02:00  INFO 21426 --- [spring] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 107 ms
+2025-08-14T13:14:02.809+02:00  INFO 21426 --- [spring] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-14T13:14:02.824+02:00  INFO 21426 --- [spring] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.mariadb.jdbc.Connection@7d5dfb52
+2025-08-14T13:14:02.824+02:00  INFO 21426 --- [spring] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-14T13:14:02.831+02:00  INFO 21426 --- [spring] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-14T13:14:02.844+02:00  INFO 21426 --- [spring] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-08-14T13:14:02.854+02:00  INFO 21426 --- [spring] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-14T13:14:02.881+02:00  WARN 21426 --- [spring] [           main] org.hibernate.orm.deprecation            : HHH90000025: MariaDBDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-14T13:14:02.883+02:00  INFO 21426 --- [spring] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 11.7.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-08-14T13:14:02.942+02:00  INFO 21426 --- [spring] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-14T13:14:02.942+02:00  INFO 21426 --- [spring] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-14T13:14:02.982+02:00  INFO 21426 --- [spring] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-14T13:14:03.011+02:00  INFO 21426 --- [spring] [           main] de.friedrichjan.spring.Application       : Started Application in 0.451 seconds (process running for 0.621)
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: ../../k6/single-request.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 1 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+2025-08-14T13:14:04.707+02:00  INFO 21426 --- [spring] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-14T13:14:04.707+02:00  INFO 21426 --- [spring] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-14T13:14:04.707+02:00  INFO 21426 --- [spring] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=11.16ms min=11.16ms med=11.16ms max=11.16ms p(90)=11.16ms p(95)=11.16ms
+      { expected_response:true }...: avg=11.16ms min=11.16ms med=11.16ms max=11.16ms p(90)=11.16ms p(95)=11.16ms
+    http_req_failed................: 0.00% 0 out of 1
+    http_reqs......................: 1     69.757355/s
+
+    EXECUTION
+    iteration_duration.............: avg=13.72ms min=13.72ms med=13.72ms max=13.72ms p(90)=13.72ms p(95)=13.72ms
+    iterations.....................: 1     69.757355/s
+
+    NETWORK
+    data_received..................: 226 B 16 kB/s
+    data_sent......................: 89 B  6.2 kB/s
+
+
+
+
+running (00m00.0s), 0/1 VUs, 1 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.0s/10m0s  1/1 shared iters
+🔑 [Run 7/10] Dropping caches (root)...
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+2025-08-14T13:14:06.432+02:00  INFO 21480 --- [spring] [           main] de.friedrichjan.spring.Application       : Starting AOT-processed Application using Java 24.0.1 with PID 21480 (/media/Data/Seafile/Dokumente/Fernuni Hagen/Fakultät für Mathematik und Informatik/Masterarbeit/code/spring/target_native_default/spring started by brooklyn in /media/Data/Seafile/Dokumente/Fernuni Hagen/Fakultät für Mathematik und Informatik/Masterarbeit/code/spring/messungen)
+2025-08-14T13:14:06.433+02:00  INFO 21480 --- [spring] [           main] de.friedrichjan.spring.Application       : No active profile set, falling back to 1 default profile: "default"
+2025-08-14T13:14:06.511+02:00  INFO 21480 --- [spring] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-14T13:14:06.518+02:00  INFO 21480 --- [spring] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-14T13:14:06.518+02:00  INFO 21480 --- [spring] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-14T13:14:06.537+02:00  INFO 21480 --- [spring] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-14T13:14:06.537+02:00  INFO 21480 --- [spring] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 104 ms
+2025-08-14T13:14:06.573+02:00  INFO 21480 --- [spring] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-14T13:14:06.588+02:00  INFO 21480 --- [spring] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.mariadb.jdbc.Connection@3f1509ed
+2025-08-14T13:14:06.589+02:00  INFO 21480 --- [spring] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-14T13:14:06.596+02:00  INFO 21480 --- [spring] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-14T13:14:06.609+02:00  INFO 21480 --- [spring] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-08-14T13:14:06.621+02:00  INFO 21480 --- [spring] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-14T13:14:06.643+02:00  WARN 21480 --- [spring] [           main] org.hibernate.orm.deprecation            : HHH90000025: MariaDBDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-14T13:14:06.645+02:00  INFO 21480 --- [spring] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 11.7.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-08-14T13:14:06.704+02:00  INFO 21480 --- [spring] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-14T13:14:06.704+02:00  INFO 21480 --- [spring] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-14T13:14:06.774+02:00  INFO 21480 --- [spring] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-14T13:14:06.774+02:00  INFO 21480 --- [spring] [           main] de.friedrichjan.spring.Application       : Started Application in 0.442 seconds (process running for 0.611)
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: ../../k6/single-request.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 1 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+2025-08-14T13:14:08.481+02:00  INFO 21480 --- [spring] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-14T13:14:08.481+02:00  INFO 21480 --- [spring] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-14T13:14:08.481+02:00  INFO 21480 --- [spring] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=11.71ms min=11.71ms med=11.71ms max=11.71ms p(90)=11.71ms p(95)=11.71ms
+      { expected_response:true }...: avg=11.71ms min=11.71ms med=11.71ms max=11.71ms p(90)=11.71ms p(95)=11.71ms
+    http_req_failed................: 0.00% 0 out of 1
+    http_reqs......................: 1     70.415866/s
+
+    EXECUTION
+    iteration_duration.............: avg=13.93ms min=13.93ms med=13.93ms max=13.93ms p(90)=13.93ms p(95)=13.93ms
+    iterations.....................: 1     70.415866/s
+
+    NETWORK
+    data_received..................: 226 B 16 kB/s
+    data_sent......................: 89 B  6.3 kB/s
+
+
+
+
+running (00m00.0s), 0/1 VUs, 1 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.0s/10m0s  1/1 shared iters
+🔑 [Run 8/10] Dropping caches (root)...
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+2025-08-14T13:14:10.179+02:00  INFO 21533 --- [spring] [           main] de.friedrichjan.spring.Application       : Starting AOT-processed Application using Java 24.0.1 with PID 21533 (/media/Data/Seafile/Dokumente/Fernuni Hagen/Fakultät für Mathematik und Informatik/Masterarbeit/code/spring/target_native_default/spring started by brooklyn in /media/Data/Seafile/Dokumente/Fernuni Hagen/Fakultät für Mathematik und Informatik/Masterarbeit/code/spring/messungen)
+2025-08-14T13:14:10.180+02:00  INFO 21533 --- [spring] [           main] de.friedrichjan.spring.Application       : No active profile set, falling back to 1 default profile: "default"
+2025-08-14T13:14:10.252+02:00  INFO 21533 --- [spring] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-14T13:14:10.259+02:00  INFO 21533 --- [spring] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-14T13:14:10.259+02:00  INFO 21533 --- [spring] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-14T13:14:10.282+02:00  INFO 21533 --- [spring] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-14T13:14:10.282+02:00  INFO 21533 --- [spring] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 102 ms
+2025-08-14T13:14:10.323+02:00  INFO 21533 --- [spring] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-14T13:14:10.339+02:00  INFO 21533 --- [spring] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.mariadb.jdbc.Connection@13650a
+2025-08-14T13:14:10.339+02:00  INFO 21533 --- [spring] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-14T13:14:10.347+02:00  INFO 21533 --- [spring] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-14T13:14:10.360+02:00  INFO 21533 --- [spring] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-08-14T13:14:10.370+02:00  INFO 21533 --- [spring] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-14T13:14:10.394+02:00  WARN 21533 --- [spring] [           main] org.hibernate.orm.deprecation            : HHH90000025: MariaDBDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-14T13:14:10.395+02:00  INFO 21533 --- [spring] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 11.7.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-08-14T13:14:10.454+02:00  INFO 21533 --- [spring] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-14T13:14:10.454+02:00  INFO 21533 --- [spring] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-14T13:14:10.495+02:00  INFO 21533 --- [spring] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-14T13:14:10.522+02:00  INFO 21533 --- [spring] [           main] de.friedrichjan.spring.Application       : Started Application in 0.444 seconds (process running for 0.613)
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: ../../k6/single-request.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 1 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+2025-08-14T13:14:12.247+02:00  INFO 21533 --- [spring] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-14T13:14:12.247+02:00  INFO 21533 --- [spring] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-14T13:14:12.248+02:00  INFO 21533 --- [spring] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=10.33ms min=10.33ms med=10.33ms max=10.33ms p(90)=10.33ms p(95)=10.33ms
+      { expected_response:true }...: avg=10.33ms min=10.33ms med=10.33ms max=10.33ms p(90)=10.33ms p(95)=10.33ms
+    http_req_failed................: 0.00% 0 out of 1
+    http_reqs......................: 1     71.158094/s
+
+    EXECUTION
+    iteration_duration.............: avg=13.12ms min=13.12ms med=13.12ms max=13.12ms p(90)=13.12ms p(95)=13.12ms
+    iterations.....................: 1     71.158094/s
+
+    NETWORK
+    data_received..................: 226 B 16 kB/s
+    data_sent......................: 89 B  6.3 kB/s
+
+
+
+
+running (00m00.0s), 0/1 VUs, 1 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.0s/10m0s  1/1 shared iters
+🔑 [Run 9/10] Dropping caches (root)...
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+2025-08-14T13:14:13.978+02:00  INFO 21589 --- [spring] [           main] de.friedrichjan.spring.Application       : Starting AOT-processed Application using Java 24.0.1 with PID 21589 (/media/Data/Seafile/Dokumente/Fernuni Hagen/Fakultät für Mathematik und Informatik/Masterarbeit/code/spring/target_native_default/spring started by brooklyn in /media/Data/Seafile/Dokumente/Fernuni Hagen/Fakultät für Mathematik und Informatik/Masterarbeit/code/spring/messungen)
+2025-08-14T13:14:13.979+02:00  INFO 21589 --- [spring] [           main] de.friedrichjan.spring.Application       : No active profile set, falling back to 1 default profile: "default"
+2025-08-14T13:14:14.062+02:00  INFO 21589 --- [spring] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-14T13:14:14.070+02:00  INFO 21589 --- [spring] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-14T13:14:14.070+02:00  INFO 21589 --- [spring] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-14T13:14:14.093+02:00  INFO 21589 --- [spring] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-14T13:14:14.093+02:00  INFO 21589 --- [spring] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 114 ms
+2025-08-14T13:14:14.127+02:00  INFO 21589 --- [spring] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-14T13:14:14.142+02:00  INFO 21589 --- [spring] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.mariadb.jdbc.Connection@408bbf22
+2025-08-14T13:14:14.143+02:00  INFO 21589 --- [spring] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-14T13:14:14.151+02:00  INFO 21589 --- [spring] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-14T13:14:14.163+02:00  INFO 21589 --- [spring] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-08-14T13:14:14.174+02:00  INFO 21589 --- [spring] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-14T13:14:14.196+02:00  WARN 21589 --- [spring] [           main] org.hibernate.orm.deprecation            : HHH90000025: MariaDBDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-14T13:14:14.198+02:00  INFO 21589 --- [spring] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 11.7.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-08-14T13:14:14.259+02:00  INFO 21589 --- [spring] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-14T13:14:14.259+02:00  INFO 21589 --- [spring] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-14T13:14:14.301+02:00  INFO 21589 --- [spring] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-14T13:14:14.329+02:00  INFO 21589 --- [spring] [           main] de.friedrichjan.spring.Application       : Started Application in 0.451 seconds (process running for 0.619)
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: ../../k6/single-request.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 1 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+2025-08-14T13:14:16.035+02:00  INFO 21589 --- [spring] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-14T13:14:16.035+02:00  INFO 21589 --- [spring] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-14T13:14:16.035+02:00  INFO 21589 --- [spring] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=10.28ms min=10.28ms med=10.28ms max=10.28ms p(90)=10.28ms p(95)=10.28ms
+      { expected_response:true }...: avg=10.28ms min=10.28ms med=10.28ms max=10.28ms p(90)=10.28ms p(95)=10.28ms
+    http_req_failed................: 0.00% 0 out of 1
+    http_reqs......................: 1     77.717517/s
+
+    EXECUTION
+    iteration_duration.............: avg=12.36ms min=12.36ms med=12.36ms max=12.36ms p(90)=12.36ms p(95)=12.36ms
+    iterations.....................: 1     77.717517/s
+
+    NETWORK
+    data_received..................: 226 B 18 kB/s
+    data_sent......................: 89 B  6.9 kB/s
+
+
+
+
+running (00m00.0s), 0/1 VUs, 1 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.0s/10m0s  1/1 shared iters
+🔑 [Run 10/10] Dropping caches (root)...
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+2025-08-14T13:14:17.746+02:00  INFO 21643 --- [spring] [           main] de.friedrichjan.spring.Application       : Starting AOT-processed Application using Java 24.0.1 with PID 21643 (/media/Data/Seafile/Dokumente/Fernuni Hagen/Fakultät für Mathematik und Informatik/Masterarbeit/code/spring/target_native_default/spring started by brooklyn in /media/Data/Seafile/Dokumente/Fernuni Hagen/Fakultät für Mathematik und Informatik/Masterarbeit/code/spring/messungen)
+2025-08-14T13:14:17.747+02:00  INFO 21643 --- [spring] [           main] de.friedrichjan.spring.Application       : No active profile set, falling back to 1 default profile: "default"
+2025-08-14T13:14:17.824+02:00  INFO 21643 --- [spring] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-14T13:14:17.832+02:00  INFO 21643 --- [spring] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-14T13:14:17.832+02:00  INFO 21643 --- [spring] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-14T13:14:17.849+02:00  INFO 21643 --- [spring] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-14T13:14:17.849+02:00  INFO 21643 --- [spring] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 102 ms
+2025-08-14T13:14:17.883+02:00  INFO 21643 --- [spring] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-14T13:14:17.898+02:00  INFO 21643 --- [spring] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.mariadb.jdbc.Connection@4271c444
+2025-08-14T13:14:17.899+02:00  INFO 21643 --- [spring] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-14T13:14:17.906+02:00  INFO 21643 --- [spring] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-14T13:14:17.918+02:00  INFO 21643 --- [spring] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-08-14T13:14:17.928+02:00  INFO 21643 --- [spring] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-14T13:14:17.951+02:00  WARN 21643 --- [spring] [           main] org.hibernate.orm.deprecation            : HHH90000025: MariaDBDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-14T13:14:17.953+02:00  INFO 21643 --- [spring] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 11.7.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-08-14T13:14:18.013+02:00  INFO 21643 --- [spring] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-14T13:14:18.013+02:00  INFO 21643 --- [spring] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-14T13:14:18.084+02:00  INFO 21643 --- [spring] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-14T13:14:18.084+02:00  INFO 21643 --- [spring] [           main] de.friedrichjan.spring.Application       : Started Application in 0.439 seconds (process running for 0.609)
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: ../../k6/single-request.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 1 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+2025-08-14T13:14:19.817+02:00  INFO 21643 --- [spring] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-14T13:14:19.817+02:00  INFO 21643 --- [spring] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-14T13:14:19.817+02:00  INFO 21643 --- [spring] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=9.96ms  min=9.96ms  med=9.96ms  max=9.96ms  p(90)=9.96ms  p(95)=9.96ms 
+      { expected_response:true }...: avg=9.96ms  min=9.96ms  med=9.96ms  max=9.96ms  p(90)=9.96ms  p(95)=9.96ms 
+    http_req_failed................: 0.00% 0 out of 1
+    http_reqs......................: 1     82.704086/s
+
+    EXECUTION
+    iteration_duration.............: avg=11.65ms min=11.65ms med=11.65ms max=11.65ms p(90)=11.65ms p(95)=11.65ms
+    iterations.....................: 1     82.704086/s
+
+    NETWORK
+    data_received..................: 226 B 19 kB/s
+    data_sent......................: 89 B  7.4 kB/s
+
+
+
+
+running (00m00.0s), 0/1 VUs, 1 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.0s/10m0s  1/1 shared iters

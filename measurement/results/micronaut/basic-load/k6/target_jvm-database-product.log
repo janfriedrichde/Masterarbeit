@@ -1,0 +1,136 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: basic-load-databaseproduct.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 10000 max VUs, 1m0s max duration (incl. graceful stop):
+              * databaseproduct: 8000.00 iterations/s for 30s (maxVUs: 1000-10000, gracefulStop: 30s)
+
+
+running (0m00.9s), 01751/01751 VUs, 0 complete and 0 interrupted iterations
+databaseproduct   [   3% ] 01751/01751 VUs  00.9s/30s  8000.00 iters/s
+
+running (0m01.9s), 02663/02666 VUs, 2693 complete and 0 interrupted iterations
+databaseproduct   [   6% ] 02663/02666 VUs  01.9s/30s  8000.00 iters/s
+
+running (0m02.9s), 03219/03222 VUs, 9089 complete and 0 interrupted iterations
+databaseproduct   [  10% ] 03219/03222 VUs  02.9s/30s  8000.00 iters/s
+
+running (0m03.9s), 03482/03486 VUs, 16456 complete and 0 interrupted iterations
+databaseproduct   [  13% ] 03482/03486 VUs  03.9s/30s  8000.00 iters/s
+
+running (0m04.9s), 03311/03508 VUs, 24597 complete and 0 interrupted iterations
+databaseproduct   [  16% ] 03311/03508 VUs  04.9s/30s  8000.00 iters/s
+
+running (0m05.9s), 02269/03508 VUs, 33639 complete and 0 interrupted iterations
+databaseproduct   [  20% ] 02269/03508 VUs  05.9s/30s  8000.00 iters/s
+
+running (0m06.9s), 00473/03508 VUs, 43435 complete and 0 interrupted iterations
+databaseproduct   [  23% ] 00473/03508 VUs  06.9s/30s  8000.00 iters/s
+
+running (0m07.9s), 00009/03508 VUs, 51899 complete and 0 interrupted iterations
+databaseproduct   [  26% ] 00009/03508 VUs  07.9s/30s  8000.00 iters/s
+
+running (0m08.9s), 00006/03508 VUs, 59902 complete and 0 interrupted iterations
+databaseproduct   [  30% ] 00006/03508 VUs  08.9s/30s  8000.00 iters/s
+
+running (0m09.9s), 00008/03508 VUs, 67900 complete and 0 interrupted iterations
+databaseproduct   [  33% ] 00008/03508 VUs  09.9s/30s  8000.00 iters/s
+
+running (0m10.9s), 00007/03508 VUs, 75901 complete and 0 interrupted iterations
+databaseproduct   [  36% ] 00007/03508 VUs  10.9s/30s  8000.00 iters/s
+
+running (0m11.9s), 00006/03508 VUs, 83902 complete and 0 interrupted iterations
+databaseproduct   [  40% ] 00006/03508 VUs  11.9s/30s  8000.00 iters/s
+
+running (0m12.9s), 00008/03508 VUs, 91900 complete and 0 interrupted iterations
+databaseproduct   [  43% ] 00008/03508 VUs  12.9s/30s  8000.00 iters/s
+
+running (0m13.9s), 00008/03508 VUs, 99900 complete and 0 interrupted iterations
+databaseproduct   [  46% ] 00008/03508 VUs  13.9s/30s  8000.00 iters/s
+
+running (0m14.9s), 00011/03508 VUs, 107897 complete and 0 interrupted iterations
+databaseproduct   [  50% ] 00011/03508 VUs  14.9s/30s  8000.00 iters/s
+
+running (0m15.9s), 00008/03508 VUs, 115900 complete and 0 interrupted iterations
+databaseproduct   [  53% ] 00008/03508 VUs  15.9s/30s  8000.00 iters/s
+
+running (0m16.9s), 00007/03508 VUs, 123901 complete and 0 interrupted iterations
+databaseproduct   [  56% ] 00007/03508 VUs  16.9s/30s  8000.00 iters/s
+
+running (0m17.9s), 00008/03508 VUs, 131900 complete and 0 interrupted iterations
+databaseproduct   [  60% ] 00008/03508 VUs  17.9s/30s  8000.00 iters/s
+
+running (0m18.9s), 00009/03508 VUs, 139899 complete and 0 interrupted iterations
+databaseproduct   [  63% ] 00009/03508 VUs  18.9s/30s  8000.00 iters/s
+
+running (0m19.9s), 00006/03508 VUs, 147902 complete and 0 interrupted iterations
+databaseproduct   [  66% ] 00006/03508 VUs  19.9s/30s  8000.00 iters/s
+
+running (0m20.9s), 00007/03508 VUs, 155901 complete and 0 interrupted iterations
+databaseproduct   [  70% ] 00007/03508 VUs  20.9s/30s  8000.00 iters/s
+
+running (0m21.9s), 00008/03508 VUs, 163900 complete and 0 interrupted iterations
+databaseproduct   [  73% ] 00008/03508 VUs  21.9s/30s  8000.00 iters/s
+
+running (0m22.9s), 00007/03508 VUs, 171901 complete and 0 interrupted iterations
+databaseproduct   [  76% ] 00007/03508 VUs  22.9s/30s  8000.00 iters/s
+
+running (0m23.9s), 00009/03508 VUs, 179899 complete and 0 interrupted iterations
+databaseproduct   [  80% ] 00009/03508 VUs  23.9s/30s  8000.00 iters/s
+
+running (0m24.9s), 00007/03508 VUs, 187901 complete and 0 interrupted iterations
+databaseproduct   [  83% ] 00007/03508 VUs  24.9s/30s  8000.00 iters/s
+
+running (0m25.9s), 00007/03508 VUs, 195901 complete and 0 interrupted iterations
+databaseproduct   [  86% ] 00007/03508 VUs  25.9s/30s  8000.00 iters/s
+
+running (0m26.9s), 00007/03508 VUs, 203901 complete and 0 interrupted iterations
+databaseproduct   [  90% ] 00007/03508 VUs  26.9s/30s  8000.00 iters/s
+
+running (0m27.9s), 00007/03508 VUs, 211901 complete and 0 interrupted iterations
+databaseproduct   [  93% ] 00007/03508 VUs  27.9s/30s  8000.00 iters/s
+
+running (0m28.9s), 00010/03508 VUs, 219898 complete and 0 interrupted iterations
+databaseproduct   [  96% ] 00010/03508 VUs  28.9s/30s  8000.00 iters/s
+
+running (0m29.9s), 00008/03508 VUs, 227900 complete and 0 interrupted iterations
+databaseproduct   [ 100% ] 00008/03508 VUs  29.9s/30s  8000.00 iters/s
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 228421  7612.690536/s
+    checks_succeeded...: 100.00% 228421 out of 228421
+    checks_failed......: 0.00%   0 out of 228421
+
+    ✓ 200
+
+    HTTP
+    http_req_duration..............: avg=77.4ms  min=558.03µs med=872.94µs max=1.49s p(90)=414.63ms p(95)=438.66ms
+      { expected_response:true }...: avg=77.4ms  min=558.03µs med=872.94µs max=1.49s p(90)=414.63ms p(95)=438.66ms
+    http_req_failed................: 0.00%  0 out of 228421
+    http_reqs......................: 228421 7612.690536/s
+
+    EXECUTION
+    dropped_iterations.............: 11581  385.965253/s
+    iteration_duration.............: avg=77.48ms min=613.9µs  med=938.73µs max=1.49s p(90)=414.7ms  p(95)=438.73ms
+    iterations.....................: 228421 7612.690536/s
+    vus............................: 8      min=6           max=3482
+    vus_max........................: 3508   min=1751        max=3508
+
+    NETWORK
+    data_received..................: 80 MB  2.7 MB/s
+    data_sent......................: 23 MB  753 kB/s
+
+
+
+
+running (0m30.0s), 00000/03508 VUs, 228421 complete and 0 interrupted iterations
+databaseproduct ✓ [ 100% ] 00000/03508 VUs  30s  8000.00 iters/s

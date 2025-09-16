@@ -1,0 +1,135 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: basic-load-fibonacci.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 10000 max VUs, 1m0s max duration (incl. graceful stop):
+              * fibonacci: 100.00 iterations/s for 30s (maxVUs: 200-10000, gracefulStop: 30s)
+
+
+running (0m01.0s), 00024/00200 VUs, 75 complete and 0 interrupted iterations
+fibonacci   [   3% ] 00024/00200 VUs  01.0s/30s  100.00 iters/s
+
+running (0m02.0s), 00032/00200 VUs, 167 complete and 0 interrupted iterations
+fibonacci   [   7% ] 00032/00200 VUs  02.0s/30s  100.00 iters/s
+
+running (0m03.0s), 00028/00200 VUs, 271 complete and 0 interrupted iterations
+fibonacci   [  10% ] 00028/00200 VUs  03.0s/30s  100.00 iters/s
+
+running (0m04.0s), 00034/00200 VUs, 365 complete and 0 interrupted iterations
+fibonacci   [  13% ] 00034/00200 VUs  04.0s/30s  100.00 iters/s
+
+running (0m05.0s), 00026/00200 VUs, 473 complete and 0 interrupted iterations
+fibonacci   [  17% ] 00026/00200 VUs  05.0s/30s  100.00 iters/s
+
+running (0m06.0s), 00045/00200 VUs, 554 complete and 0 interrupted iterations
+fibonacci   [  20% ] 00045/00200 VUs  06.0s/30s  100.00 iters/s
+
+running (0m07.0s), 00046/00200 VUs, 653 complete and 0 interrupted iterations
+fibonacci   [  23% ] 00046/00200 VUs  07.0s/30s  100.00 iters/s
+
+running (0m08.0s), 00052/00200 VUs, 747 complete and 0 interrupted iterations
+fibonacci   [  27% ] 00052/00200 VUs  08.0s/30s  100.00 iters/s
+
+running (0m09.0s), 00040/00200 VUs, 859 complete and 0 interrupted iterations
+fibonacci   [  30% ] 00040/00200 VUs  09.0s/30s  100.00 iters/s
+
+running (0m10.0s), 00042/00200 VUs, 957 complete and 0 interrupted iterations
+fibonacci   [  33% ] 00042/00200 VUs  10.0s/30s  100.00 iters/s
+
+running (0m11.0s), 00032/00200 VUs, 1067 complete and 0 interrupted iterations
+fibonacci   [  37% ] 00032/00200 VUs  11.0s/30s  100.00 iters/s
+
+running (0m12.0s), 00030/00200 VUs, 1169 complete and 0 interrupted iterations
+fibonacci   [  40% ] 00030/00200 VUs  12.0s/30s  100.00 iters/s
+
+running (0m13.0s), 00038/00200 VUs, 1261 complete and 0 interrupted iterations
+fibonacci   [  43% ] 00038/00200 VUs  13.0s/30s  100.00 iters/s
+
+running (0m14.0s), 00028/00200 VUs, 1371 complete and 0 interrupted iterations
+fibonacci   [  47% ] 00028/00200 VUs  14.0s/30s  100.00 iters/s
+
+running (0m15.0s), 00025/00200 VUs, 1474 complete and 0 interrupted iterations
+fibonacci   [  50% ] 00025/00200 VUs  15.0s/30s  100.00 iters/s
+
+running (0m16.0s), 00031/00200 VUs, 1568 complete and 0 interrupted iterations
+fibonacci   [  53% ] 00031/00200 VUs  16.0s/30s  100.00 iters/s
+
+running (0m17.0s), 00063/00200 VUs, 1636 complete and 0 interrupted iterations
+fibonacci   [  57% ] 00063/00200 VUs  17.0s/30s  100.00 iters/s
+
+running (0m18.0s), 00068/00200 VUs, 1731 complete and 0 interrupted iterations
+fibonacci   [  60% ] 00068/00200 VUs  18.0s/30s  100.00 iters/s
+
+running (0m19.0s), 00044/00200 VUs, 1855 complete and 0 interrupted iterations
+fibonacci   [  63% ] 00044/00200 VUs  19.0s/30s  100.00 iters/s
+
+running (0m20.0s), 00035/00200 VUs, 1964 complete and 0 interrupted iterations
+fibonacci   [  67% ] 00035/00200 VUs  20.0s/30s  100.00 iters/s
+
+running (0m21.0s), 00046/00200 VUs, 2053 complete and 0 interrupted iterations
+fibonacci   [  70% ] 00046/00200 VUs  21.0s/30s  100.00 iters/s
+
+running (0m22.0s), 00037/00200 VUs, 2162 complete and 0 interrupted iterations
+fibonacci   [  73% ] 00037/00200 VUs  22.0s/30s  100.00 iters/s
+
+running (0m23.0s), 00014/00200 VUs, 2285 complete and 0 interrupted iterations
+fibonacci   [  77% ] 00014/00200 VUs  23.0s/30s  100.00 iters/s
+
+running (0m24.0s), 00030/00200 VUs, 2369 complete and 0 interrupted iterations
+fibonacci   [  80% ] 00030/00200 VUs  24.0s/30s  100.00 iters/s
+
+running (0m25.0s), 00033/00200 VUs, 2466 complete and 0 interrupted iterations
+fibonacci   [  83% ] 00033/00200 VUs  25.0s/30s  100.00 iters/s
+
+running (0m26.0s), 00032/00200 VUs, 2567 complete and 0 interrupted iterations
+fibonacci   [  87% ] 00032/00200 VUs  26.0s/30s  100.00 iters/s
+
+running (0m27.0s), 00030/00200 VUs, 2669 complete and 0 interrupted iterations
+fibonacci   [  90% ] 00030/00200 VUs  27.0s/30s  100.00 iters/s
+
+running (0m28.0s), 00029/00200 VUs, 2770 complete and 0 interrupted iterations
+fibonacci   [  93% ] 00029/00200 VUs  28.0s/30s  100.00 iters/s
+
+running (0m29.0s), 00022/00200 VUs, 2877 complete and 0 interrupted iterations
+fibonacci   [  97% ] 00022/00200 VUs  29.0s/30s  100.00 iters/s
+
+running (0m30.0s), 00011/00200 VUs, 2988 complete and 0 interrupted iterations
+fibonacci   [ 100% ] 00011/00200 VUs  30.0s/30s  100.00 iters/s
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 3001    98.730038/s
+    checks_succeeded...: 100.00% 3001 out of 3001
+    checks_failed......: 0.00%   0 out of 3001
+
+    ✓ 200
+
+    HTTP
+    http_req_duration..............: avg=349.27ms min=310.72µs med=204.94ms max=2.21s p(90)=949.46ms p(95)=1.24s
+      { expected_response:true }...: avg=349.27ms min=310.72µs med=204.94ms max=2.21s p(90)=949.46ms p(95)=1.24s
+    http_req_failed................: 0.00%  0 out of 3001
+    http_reqs......................: 3001   98.730038/s
+
+    EXECUTION
+    iteration_duration.............: avg=349.39ms min=396.84µs med=205.03ms max=2.21s p(90)=949.55ms p(95)=1.24s
+    iterations.....................: 3001   98.730038/s
+    vus............................: 11     min=11        max=68 
+    vus_max........................: 200    min=200       max=200
+
+    NETWORK
+    data_received..................: 323 kB 11 kB/s
+    data_sent......................: 270 kB 8.9 kB/s
+
+
+
+
+running (0m30.4s), 00000/00200 VUs, 3001 complete and 0 interrupted iterations
+fibonacci ✓ [ 100% ] 00000/00200 VUs  30s  100.00 iters/s

@@ -1,0 +1,47 @@
+brooklyn@server:~/k6$ k6 run -e BASE_URL='http://192.168.0.183:8080' -e SCENARIO=staticJson basic-load.js
+
+         /\      Grafana   /‾‾/
+    /\  /  \     |\  __   /  /
+   /  \/    \    | |/ /  /   ‾‾\
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/
+
+     execution: local
+        script: basic-load.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 10000 max VUs, 1m0s max duration (incl. graceful stop):
+              * staticJson: 50000.00 iterations/s for 30s (maxVUs: 1000-10000, gracefulStop: 30s)
+
+
+
+  █ TOTAL RESULTS
+
+    checks_total.......: 1467438 48810.388991/s
+    checks_succeeded...: 100.00% 1467438 out of 1467438
+    checks_failed......: 0.00%   0 out of 1467438
+
+    ✓ 200
+
+    HTTP
+    http_req_duration..............: avg=5.29ms min=183.75µs med=384.96µs max=416.75ms p(90)=12.22ms p(95)=25.62ms
+      { expected_response:true }...: avg=5.29ms min=183.75µs med=384.96µs max=416.75ms p(90)=12.22ms p(95)=25.62ms
+    http_req_failed................: 0.00%   0 out of 1467438
+    http_reqs......................: 1467438 48810.388991/s
+
+    EXECUTION
+    dropped_iterations.............: 32562   1083.08759/s
+    iteration_duration.............: avg=6.59ms min=247.58µs med=470.8µs  max=1.07s    p(90)=17.99ms p(95)=30.7ms
+    iterations.....................: 1467438 48810.388991/s
+    vus............................: 204     min=18           max=1503
+    vus_max........................: 1970    min=1632         max=1970
+
+    NETWORK
+    data_received..................: 289 MB  9.6 MB/s
+    data_sent......................: 132 MB  4.4 MB/s
+
+
+
+
+running (0m30.1s), 00000/01970 VUs, 1467438 complete and 0 interrupted iterations
+staticJson ✓ [======================================] 00000/01970 VUs  30s  50000.00 iters/s

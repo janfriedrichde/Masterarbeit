@@ -1,0 +1,136 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: basic-load-staticjson.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 10000 max VUs, 1m0s max duration (incl. graceful stop):
+              * staticjson: 50000.00 iterations/s for 30s (maxVUs: 1000-10000, gracefulStop: 30s)
+
+
+running (0m01.0s), 00033/01035 VUs, 46035 complete and 0 interrupted iterations
+staticjson   [   3% ] 00033/01035 VUs  01.0s/30s  50000.00 iters/s
+
+running (0m02.0s), 00020/01035 VUs, 96047 complete and 0 interrupted iterations
+staticjson   [   7% ] 00020/01035 VUs  02.0s/30s  50000.00 iters/s
+
+running (0m03.0s), 00025/01035 VUs, 146043 complete and 0 interrupted iterations
+staticjson   [  10% ] 00025/01035 VUs  03.0s/30s  50000.00 iters/s
+
+running (0m04.0s), 00019/01035 VUs, 196051 complete and 0 interrupted iterations
+staticjson   [  13% ] 00066/01035 VUs  04.0s/30s  50000.00 iters/s
+
+running (0m05.0s), 00018/01037 VUs, 246048 complete and 0 interrupted iterations
+staticjson   [  17% ] 00018/01037 VUs  05.0s/30s  50000.00 iters/s
+
+running (0m06.0s), 00022/01037 VUs, 296044 complete and 0 interrupted iterations
+staticjson   [  20% ] 00022/01037 VUs  06.0s/30s  50000.00 iters/s
+
+running (0m07.0s), 00037/01037 VUs, 345862 complete and 0 interrupted iterations
+staticjson   [  23% ] 00037/01037 VUs  07.0s/30s  50000.00 iters/s
+
+running (0m08.0s), 00020/01039 VUs, 396046 complete and 0 interrupted iterations
+staticjson   [  27% ] 00020/01039 VUs  08.0s/30s  50000.00 iters/s
+
+running (0m09.0s), 00229/01039 VUs, 445741 complete and 0 interrupted iterations
+staticjson   [  30% ] 00229/01039 VUs  09.0s/30s  50000.00 iters/s
+
+running (0m10.0s), 00285/01039 VUs, 495703 complete and 0 interrupted iterations
+staticjson   [  33% ] 00284/01039 VUs  10.0s/30s  50000.00 iters/s
+
+running (0m11.0s), 00486/01041 VUs, 545385 complete and 0 interrupted iterations
+staticjson   [  37% ] 00485/01041 VUs  11.0s/30s  50000.00 iters/s
+
+running (0m12.0s), 00023/01041 VUs, 596041 complete and 0 interrupted iterations
+staticjson   [  40% ] 00022/01041 VUs  12.0s/30s  50000.00 iters/s
+
+running (0m13.0s), 00019/01041 VUs, 646045 complete and 0 interrupted iterations
+staticjson   [  43% ] 00021/01041 VUs  13.0s/30s  50000.00 iters/s
+
+running (0m14.0s), 00018/01041 VUs, 696044 complete and 0 interrupted iterations
+staticjson   [  47% ] 00017/01041 VUs  14.0s/30s  50000.00 iters/s
+
+running (0m15.0s), 00018/01041 VUs, 746048 complete and 0 interrupted iterations
+staticjson   [  50% ] 00017/01041 VUs  15.0s/30s  50000.00 iters/s
+
+running (0m16.0s), 00021/01041 VUs, 796042 complete and 0 interrupted iterations
+staticjson   [  53% ] 00021/01041 VUs  16.0s/30s  50000.00 iters/s
+
+running (0m17.0s), 00019/01041 VUs, 846043 complete and 0 interrupted iterations
+staticjson   [  57% ] 00018/01041 VUs  17.0s/30s  50000.00 iters/s
+
+running (0m18.0s), 00016/01041 VUs, 896047 complete and 0 interrupted iterations
+staticjson   [  60% ] 00017/01041 VUs  18.0s/30s  50000.00 iters/s
+
+running (0m19.0s), 00022/01043 VUs, 946038 complete and 0 interrupted iterations
+staticjson   [  63% ] 00022/01043 VUs  19.0s/30s  50000.00 iters/s
+
+running (0m20.0s), 00020/01043 VUs, 996047 complete and 0 interrupted iterations
+staticjson   [  67% ] 00021/01043 VUs  20.0s/30s  50000.00 iters/s
+
+running (0m21.0s), 00486/01043 VUs, 1046273 complete and 0 interrupted iterations
+staticjson   [  70% ] 00486/01043 VUs  21.0s/30s  50000.00 iters/s
+
+running (0m22.0s), 00022/01044 VUs, 1096020 complete and 0 interrupted iterations
+staticjson   [  73% ] 00022/01044 VUs  22.0s/30s  50000.00 iters/s
+
+running (0m23.0s), 00022/01044 VUs, 1146021 complete and 0 interrupted iterations
+staticjson   [  77% ] 00021/01044 VUs  23.0s/30s  50000.00 iters/s
+
+running (0m24.0s), 00021/01044 VUs, 1196020 complete and 0 interrupted iterations
+staticjson   [  80% ] 00021/01044 VUs  24.0s/30s  50000.00 iters/s
+
+running (0m25.0s), 00020/01044 VUs, 1246022 complete and 0 interrupted iterations
+staticjson   [  83% ] 00020/01044 VUs  25.0s/30s  50000.00 iters/s
+
+running (0m26.0s), 00023/01044 VUs, 1296021 complete and 0 interrupted iterations
+staticjson   [  87% ] 00023/01044 VUs  26.0s/30s  50000.00 iters/s
+
+running (0m27.0s), 00019/01044 VUs, 1346024 complete and 0 interrupted iterations
+staticjson   [  90% ] 00019/01044 VUs  27.0s/30s  50000.00 iters/s
+
+running (0m28.0s), 00019/01044 VUs, 1396023 complete and 0 interrupted iterations
+staticjson   [  93% ] 00021/01044 VUs  28.0s/30s  50000.00 iters/s
+
+running (0m29.0s), 00023/01044 VUs, 1446019 complete and 0 interrupted iterations
+staticjson   [  97% ] 00023/01044 VUs  29.0s/30s  50000.00 iters/s
+
+running (0m30.0s), 00017/01044 VUs, 1496026 complete and 0 interrupted iterations
+staticjson   [ 100% ] 00017/01044 VUs  30.0s/30s  50000.00 iters/s
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 1498076 49933.378748/s
+    checks_succeeded...: 100.00% 1498076 out of 1498076
+    checks_failed......: 0.00%   0 out of 1498076
+
+    ✓ 200
+
+    HTTP
+    http_req_duration..............: avg=778.84µs min=187.73µs med=348.43µs max=237.71ms p(90)=712.52µs p(95)=1.7ms 
+      { expected_response:true }...: avg=778.84µs min=187.73µs med=348.43µs max=237.71ms p(90)=712.52µs p(95)=1.7ms 
+    http_req_failed................: 0.00%   0 out of 1498076
+    http_reqs......................: 1498076 49933.378748/s
+
+    EXECUTION
+    dropped_iterations.............: 1924    64.130138/s
+    iteration_duration.............: avg=900.56µs min=243.18µs med=409.27µs max=1.02s    p(90)=836.98µs p(95)=2.02ms
+    iterations.....................: 1498076 49933.378748/s
+    vus............................: 17      min=17           max=486 
+    vus_max........................: 1044    min=1035         max=1044
+
+    NETWORK
+    data_received..................: 295 MB  9.8 MB/s
+    data_sent......................: 133 MB  4.4 MB/s
+
+
+
+
+running (0m30.0s), 00000/01044 VUs, 1498076 complete and 0 interrupted iterations
+staticjson ✓ [ 100% ] 00000/01044 VUs  30s  50000.00 iters/s

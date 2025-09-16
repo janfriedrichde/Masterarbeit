@@ -1,0 +1,17 @@
+#Tue Jun 03 14:41:15 UTC 2025
+micronaut:
+  application:
+    name: micronautapp
+datasources:
+  default:
+    db-type: mariadb
+    driver-class-name: org.mariadb.jdbc.Driver
+    username: db
+    password: password
+    url: jdbc:mariadb://localhost:3306/db
+jpa:
+  default:
+    compile-time-hibernate-proxies: true
+    properties:
+      hibernate:
+        physical_naming_strategy: "org.hibernate.boot.model.naming.CamelCaseToUnderscoresNamingStrategy"

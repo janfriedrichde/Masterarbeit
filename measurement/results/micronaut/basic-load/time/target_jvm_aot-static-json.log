@@ -1,0 +1,24 @@
+Command exited with non-zero status 130
+	Command being timed: "java -jar ../target_jvm_aot/micronautapp-0.1.jar"
+	User time (seconds): 42.37
+	System time (seconds): 44.70
+	Percent of CPU this job got: 230%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:37.85
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 569600
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 671
+	Minor (reclaiming a frame) page faults: 185578
+	Voluntary context switches: 1167655
+	Involuntary context switches: 27394
+	Swaps: 0
+	File system inputs: 160744
+	File system outputs: 96
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 130

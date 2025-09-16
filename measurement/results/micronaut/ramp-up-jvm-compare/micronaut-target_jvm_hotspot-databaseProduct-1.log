@@ -1,0 +1,65 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: ramp-up-databaseProduct.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 50000 max VUs, 2m30s max duration (incl. graceful stop):
+              * databaseProduct: Up to 30000.00 iterations/s for 2m0s over 1 stages (maxVUs: 4000-50000, gracefulStop: 30s)
+
+
+running (0m00.7s), 04173/04173 VUs, 0 complete and 0 interrupted iterations
+databaseProduct   [   1% ] 04173/04173 VUs  0m00.7s/2m0s  08124.47 iters/s
+
+running (0m01.7s), 05178/05180 VUs, 1401 complete and 0 interrupted iterations
+databaseProduct   [   1% ] 05178/05180 VUs  0m01.7s/2m0s  08307.72 iters/s
+
+
+  █ THRESHOLDS 
+
+    http_req_duration
+    ✗ 'p(95)<1000' p(95)=1.54s
+
+    slow_request_counter
+    ✗ 'count<10' count=1082
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 2894    1567.713278/s
+    checks_succeeded...: 100.00% 2894 out of 2894
+    checks_failed......: 0.00%   0 out of 2894
+
+    ✓ is status 200
+    ✓ duration more than 3s
+
+    CUSTOM
+    slow_request_counter...........: 1082   586.131917/s
+
+    HTTP
+    http_req_duration..............: avg=1.1s min=154.83ms med=1.42s max=1.58s p(90)=1.53s p(95)=1.54s
+      { expected_response:true }...: avg=1.1s min=154.83ms med=1.42s max=1.58s p(90)=1.53s p(95)=1.54s
+    http_req_failed................: 0.00%  0 out of 1473
+    http_reqs......................: 1473   797.94114/s
+
+    EXECUTION
+    dropped_iterations.............: 7114   3853.736095/s
+    iteration_duration.............: avg=1.1s min=154.93ms med=1.42s max=1.65s p(90)=1.53s p(95)=1.55s
+    iterations.....................: 1473   797.94114/s
+    vus............................: 5176   min=4173      max=5176
+    vus_max........................: 5180   min=4173      max=5180
+
+    NETWORK
+    data_received..................: 541 kB 293 kB/s
+    data_sent......................: 651 kB 353 kB/s
+
+
+
+
+running (0m01.9s), 00000/05182 VUs, 1404 complete and 5181 interrupted iterations
+databaseProduct ✗ [   2% ] 04497/05182 VUs  0m01.8s/2m0s  08307.99 iters/s

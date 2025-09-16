@@ -1,0 +1,450 @@
+🔑 [Run 1/10] Dropping caches (root)...
+__  ____  __  _____   ___  __ ____  ______ 
+ --/ __ \/ / / / _ | / _ \/ //_/ / / / __/ 
+ -/ /_/ / /_/ / __ |/ , _/ ,< / /_/ /\ \   
+--\___\_\____/_/ |_/_/|_/_/|_|\____/___/   
+2025-08-14 12:26:09,092 INFO  [io.quarkus] (main) quarkus 1.0-SNAPSHOT native (powered by Quarkus 3.23.4) started in 0.284s. Listening on: http://0.0.0.0:8080
+2025-08-14 12:26:09,097 INFO  [io.quarkus] (main) Profile prod activated. 
+2025-08-14 12:26:09,097 INFO  [io.quarkus] (main) Installed features: [agroal, cdi, hibernate-orm, hibernate-orm-panache, jdbc-mariadb, narayana-jta, rest, rest-jackson, smallrye-context-propagation, vertx]
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: k6/single-request.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 1 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=20.93ms min=20.93ms med=20.93ms max=20.93ms p(90)=20.93ms p(95)=20.93ms
+      { expected_response:true }...: avg=20.93ms min=20.93ms med=20.93ms max=20.93ms p(90)=20.93ms p(95)=20.93ms
+    http_req_failed................: 0.00% 0 out of 1
+    http_reqs......................: 1     41.048893/s
+
+    EXECUTION
+    iteration_duration.............: avg=23.67ms min=23.67ms med=23.67ms max=23.67ms p(90)=23.67ms p(95)=23.67ms
+    iterations.....................: 1     41.048893/s
+
+    NETWORK
+    data_received..................: 197 B 8.1 kB/s
+    data_sent......................: 89 B  3.7 kB/s
+
+
+
+
+running (00m00.0s), 0/1 VUs, 1 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.0s/10m0s  1/1 shared iters
+🔑 [Run 2/10] Dropping caches (root)...
+__  ____  __  _____   ___  __ ____  ______ 
+ --/ __ \/ / / / _ | / _ \/ //_/ / / / __/ 
+ -/ /_/ / /_/ / __ |/ , _/ ,< / /_/ /\ \   
+--\___\_\____/_/ |_/_/|_/_/|_|\____/___/   
+2025-08-14 12:26:13,869 INFO  [io.quarkus] (main) quarkus 1.0-SNAPSHOT native (powered by Quarkus 3.23.4) started in 0.284s. Listening on: http://0.0.0.0:8080
+2025-08-14 12:26:13,873 INFO  [io.quarkus] (main) Profile prod activated. 
+2025-08-14 12:26:13,873 INFO  [io.quarkus] (main) Installed features: [agroal, cdi, hibernate-orm, hibernate-orm-panache, jdbc-mariadb, narayana-jta, rest, rest-jackson, smallrye-context-propagation, vertx]
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: k6/single-request.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 1 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=19.53ms min=19.53ms med=19.53ms max=19.53ms p(90)=19.53ms p(95)=19.53ms
+      { expected_response:true }...: avg=19.53ms min=19.53ms med=19.53ms max=19.53ms p(90)=19.53ms p(95)=19.53ms
+    http_req_failed................: 0.00% 0 out of 1
+    http_reqs......................: 1     48.067349/s
+
+    EXECUTION
+    iteration_duration.............: avg=20.71ms min=20.71ms med=20.71ms max=20.71ms p(90)=20.71ms p(95)=20.71ms
+    iterations.....................: 1     48.067349/s
+
+    NETWORK
+    data_received..................: 197 B 9.5 kB/s
+    data_sent......................: 89 B  4.3 kB/s
+
+
+
+
+running (00m00.0s), 0/1 VUs, 1 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.0s/10m0s  1/1 shared iters
+🔑 [Run 3/10] Dropping caches (root)...
+__  ____  __  _____   ___  __ ____  ______ 
+ --/ __ \/ / / / _ | / _ \/ //_/ / / / __/ 
+ -/ /_/ / /_/ / __ |/ , _/ ,< / /_/ /\ \   
+--\___\_\____/_/ |_/_/|_/_/|_|\____/___/   
+2025-08-14 12:26:18,605 INFO  [io.quarkus] (main) quarkus 1.0-SNAPSHOT native (powered by Quarkus 3.23.4) started in 0.282s. Listening on: http://0.0.0.0:8080
+2025-08-14 12:26:18,609 INFO  [io.quarkus] (main) Profile prod activated. 
+2025-08-14 12:26:18,609 INFO  [io.quarkus] (main) Installed features: [agroal, cdi, hibernate-orm, hibernate-orm-panache, jdbc-mariadb, narayana-jta, rest, rest-jackson, smallrye-context-propagation, vertx]
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: k6/single-request.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 1 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=19.05ms min=19.05ms med=19.05ms max=19.05ms p(90)=19.05ms p(95)=19.05ms
+      { expected_response:true }...: avg=19.05ms min=19.05ms med=19.05ms max=19.05ms p(90)=19.05ms p(95)=19.05ms
+    http_req_failed................: 0.00% 0 out of 1
+    http_reqs......................: 1     46.555121/s
+
+    EXECUTION
+    iteration_duration.............: avg=20.76ms min=20.76ms med=20.76ms max=20.76ms p(90)=20.76ms p(95)=20.76ms
+    iterations.....................: 1     46.555121/s
+
+    NETWORK
+    data_received..................: 197 B 9.2 kB/s
+    data_sent......................: 89 B  4.1 kB/s
+
+
+
+
+running (00m00.0s), 0/1 VUs, 1 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.0s/10m0s  1/1 shared iters
+🔑 [Run 4/10] Dropping caches (root)...
+__  ____  __  _____   ___  __ ____  ______ 
+ --/ __ \/ / / / _ | / _ \/ //_/ / / / __/ 
+ -/ /_/ / /_/ / __ |/ , _/ ,< / /_/ /\ \   
+--\___\_\____/_/ |_/_/|_/_/|_|\____/___/   
+2025-08-14 12:26:23,478 INFO  [io.quarkus] (main) quarkus 1.0-SNAPSHOT native (powered by Quarkus 3.23.4) started in 0.279s. Listening on: http://0.0.0.0:8080
+2025-08-14 12:26:23,482 INFO  [io.quarkus] (main) Profile prod activated. 
+2025-08-14 12:26:23,482 INFO  [io.quarkus] (main) Installed features: [agroal, cdi, hibernate-orm, hibernate-orm-panache, jdbc-mariadb, narayana-jta, rest, rest-jackson, smallrye-context-propagation, vertx]
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: k6/single-request.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 1 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=21.03ms min=21.03ms med=21.03ms max=21.03ms p(90)=21.03ms p(95)=21.03ms
+      { expected_response:true }...: avg=21.03ms min=21.03ms med=21.03ms max=21.03ms p(90)=21.03ms p(95)=21.03ms
+    http_req_failed................: 0.00% 0 out of 1
+    http_reqs......................: 1     45.022945/s
+
+    EXECUTION
+    iteration_duration.............: avg=22.08ms min=22.08ms med=22.08ms max=22.08ms p(90)=22.08ms p(95)=22.08ms
+    iterations.....................: 1     45.022945/s
+
+    NETWORK
+    data_received..................: 197 B 8.9 kB/s
+    data_sent......................: 89 B  4.0 kB/s
+
+
+
+
+running (00m00.0s), 0/1 VUs, 1 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.0s/10m0s  1/1 shared iters
+🔑 [Run 5/10] Dropping caches (root)...
+__  ____  __  _____   ___  __ ____  ______ 
+ --/ __ \/ / / / _ | / _ \/ //_/ / / / __/ 
+ -/ /_/ / /_/ / __ |/ , _/ ,< / /_/ /\ \   
+--\___\_\____/_/ |_/_/|_/_/|_|\____/___/   
+2025-08-14 12:26:28,275 INFO  [io.quarkus] (main) quarkus 1.0-SNAPSHOT native (powered by Quarkus 3.23.4) started in 0.283s. Listening on: http://0.0.0.0:8080
+2025-08-14 12:26:28,279 INFO  [io.quarkus] (main) Profile prod activated. 
+2025-08-14 12:26:28,279 INFO  [io.quarkus] (main) Installed features: [agroal, cdi, hibernate-orm, hibernate-orm-panache, jdbc-mariadb, narayana-jta, rest, rest-jackson, smallrye-context-propagation, vertx]
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: k6/single-request.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 1 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=21.39ms min=21.39ms med=21.39ms max=21.39ms p(90)=21.39ms p(95)=21.39ms
+      { expected_response:true }...: avg=21.39ms min=21.39ms med=21.39ms max=21.39ms p(90)=21.39ms p(95)=21.39ms
+    http_req_failed................: 0.00% 0 out of 1
+    http_reqs......................: 1     40.404052/s
+
+    EXECUTION
+    iteration_duration.............: avg=24.35ms min=24.35ms med=24.35ms max=24.35ms p(90)=24.35ms p(95)=24.35ms
+    iterations.....................: 1     40.404052/s
+
+    NETWORK
+    data_received..................: 197 B 8.0 kB/s
+    data_sent......................: 89 B  3.6 kB/s
+
+
+
+
+running (00m00.0s), 0/1 VUs, 1 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.0s/10m0s  1/1 shared iters
+🔑 [Run 6/10] Dropping caches (root)...
+__  ____  __  _____   ___  __ ____  ______ 
+ --/ __ \/ / / / _ | / _ \/ //_/ / / / __/ 
+ -/ /_/ / /_/ / __ |/ , _/ ,< / /_/ /\ \   
+--\___\_\____/_/ |_/_/|_/_/|_|\____/___/   
+2025-08-14 12:26:33,076 INFO  [io.quarkus] (main) quarkus 1.0-SNAPSHOT native (powered by Quarkus 3.23.4) started in 0.283s. Listening on: http://0.0.0.0:8080
+2025-08-14 12:26:33,080 INFO  [io.quarkus] (main) Profile prod activated. 
+2025-08-14 12:26:33,080 INFO  [io.quarkus] (main) Installed features: [agroal, cdi, hibernate-orm, hibernate-orm-panache, jdbc-mariadb, narayana-jta, rest, rest-jackson, smallrye-context-propagation, vertx]
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: k6/single-request.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 1 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=20.16ms min=20.16ms med=20.16ms max=20.16ms p(90)=20.16ms p(95)=20.16ms
+      { expected_response:true }...: avg=20.16ms min=20.16ms med=20.16ms max=20.16ms p(90)=20.16ms p(95)=20.16ms
+    http_req_failed................: 0.00% 0 out of 1
+    http_reqs......................: 1     44.438012/s
+
+    EXECUTION
+    iteration_duration.............: avg=22.08ms min=22.08ms med=22.08ms max=22.08ms p(90)=22.08ms p(95)=22.08ms
+    iterations.....................: 1     44.438012/s
+
+    NETWORK
+    data_received..................: 197 B 8.8 kB/s
+    data_sent......................: 89 B  4.0 kB/s
+
+
+
+
+running (00m00.0s), 0/1 VUs, 1 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.0s/10m0s  1/1 shared iters
+🔑 [Run 7/10] Dropping caches (root)...
+__  ____  __  _____   ___  __ ____  ______ 
+ --/ __ \/ / / / _ | / _ \/ //_/ / / / __/ 
+ -/ /_/ / /_/ / __ |/ , _/ ,< / /_/ /\ \   
+--\___\_\____/_/ |_/_/|_/_/|_|\____/___/   
+2025-08-14 12:26:37,835 INFO  [io.quarkus] (main) quarkus 1.0-SNAPSHOT native (powered by Quarkus 3.23.4) started in 0.281s. Listening on: http://0.0.0.0:8080
+2025-08-14 12:26:37,839 INFO  [io.quarkus] (main) Profile prod activated. 
+2025-08-14 12:26:37,839 INFO  [io.quarkus] (main) Installed features: [agroal, cdi, hibernate-orm, hibernate-orm-panache, jdbc-mariadb, narayana-jta, rest, rest-jackson, smallrye-context-propagation, vertx]
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: k6/single-request.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 1 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=20.5ms  min=20.5ms  med=20.5ms  max=20.5ms  p(90)=20.5ms  p(95)=20.5ms 
+      { expected_response:true }...: avg=20.5ms  min=20.5ms  med=20.5ms  max=20.5ms  p(90)=20.5ms  p(95)=20.5ms 
+    http_req_failed................: 0.00% 0 out of 1
+    http_reqs......................: 1     41.708897/s
+
+    EXECUTION
+    iteration_duration.............: avg=23.45ms min=23.45ms med=23.45ms max=23.45ms p(90)=23.45ms p(95)=23.45ms
+    iterations.....................: 1     41.708897/s
+
+    NETWORK
+    data_received..................: 197 B 8.2 kB/s
+    data_sent......................: 89 B  3.7 kB/s
+
+
+
+
+running (00m00.0s), 0/1 VUs, 1 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.0s/10m0s  1/1 shared iters
+🔑 [Run 8/10] Dropping caches (root)...
+__  ____  __  _____   ___  __ ____  ______ 
+ --/ __ \/ / / / _ | / _ \/ //_/ / / / __/ 
+ -/ /_/ / /_/ / __ |/ , _/ ,< / /_/ /\ \   
+--\___\_\____/_/ |_/_/|_/_/|_|\____/___/   
+2025-08-14 12:26:42,614 INFO  [io.quarkus] (main) quarkus 1.0-SNAPSHOT native (powered by Quarkus 3.23.4) started in 0.282s. Listening on: http://0.0.0.0:8080
+2025-08-14 12:26:42,618 INFO  [io.quarkus] (main) Profile prod activated. 
+2025-08-14 12:26:42,618 INFO  [io.quarkus] (main) Installed features: [agroal, cdi, hibernate-orm, hibernate-orm-panache, jdbc-mariadb, narayana-jta, rest, rest-jackson, smallrye-context-propagation, vertx]
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: k6/single-request.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 1 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=20.22ms min=20.22ms med=20.22ms max=20.22ms p(90)=20.22ms p(95)=20.22ms
+      { expected_response:true }...: avg=20.22ms min=20.22ms med=20.22ms max=20.22ms p(90)=20.22ms p(95)=20.22ms
+    http_req_failed................: 0.00% 0 out of 1
+    http_reqs......................: 1     43.743962/s
+
+    EXECUTION
+    iteration_duration.............: avg=22.73ms min=22.73ms med=22.73ms max=22.73ms p(90)=22.73ms p(95)=22.73ms
+    iterations.....................: 1     43.743962/s
+
+    NETWORK
+    data_received..................: 197 B 8.6 kB/s
+    data_sent......................: 89 B  3.9 kB/s
+
+
+
+
+running (00m00.0s), 0/1 VUs, 1 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.0s/10m0s  1/1 shared iters
+🔑 [Run 9/10] Dropping caches (root)...
+__  ____  __  _____   ___  __ ____  ______ 
+ --/ __ \/ / / / _ | / _ \/ //_/ / / / __/ 
+ -/ /_/ / /_/ / __ |/ , _/ ,< / /_/ /\ \   
+--\___\_\____/_/ |_/_/|_/_/|_|\____/___/   
+2025-08-14 12:26:47,432 INFO  [io.quarkus] (main) quarkus 1.0-SNAPSHOT native (powered by Quarkus 3.23.4) started in 0.281s. Listening on: http://0.0.0.0:8080
+2025-08-14 12:26:47,436 INFO  [io.quarkus] (main) Profile prod activated. 
+2025-08-14 12:26:47,436 INFO  [io.quarkus] (main) Installed features: [agroal, cdi, hibernate-orm, hibernate-orm-panache, jdbc-mariadb, narayana-jta, rest, rest-jackson, smallrye-context-propagation, vertx]
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: k6/single-request.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 1 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=19.14ms min=19.14ms med=19.14ms max=19.14ms p(90)=19.14ms p(95)=19.14ms
+      { expected_response:true }...: avg=19.14ms min=19.14ms med=19.14ms max=19.14ms p(90)=19.14ms p(95)=19.14ms
+    http_req_failed................: 0.00% 0 out of 1
+    http_reqs......................: 1     45.4659/s
+
+    EXECUTION
+    iteration_duration.............: avg=21.87ms min=21.87ms med=21.87ms max=21.87ms p(90)=21.87ms p(95)=21.87ms
+    iterations.....................: 1     45.4659/s
+
+    NETWORK
+    data_received..................: 197 B 9.0 kB/s
+    data_sent......................: 89 B  4.0 kB/s
+
+
+
+
+running (00m00.0s), 0/1 VUs, 1 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.0s/10m0s  1/1 shared iters
+🔑 [Run 10/10] Dropping caches (root)...
+__  ____  __  _____   ___  __ ____  ______ 
+ --/ __ \/ / / / _ | / _ \/ //_/ / / / __/ 
+ -/ /_/ / /_/ / __ |/ , _/ ,< / /_/ /\ \   
+--\___\_\____/_/ |_/_/|_/_/|_|\____/___/   
+2025-08-14 12:26:52,375 INFO  [io.quarkus] (main) quarkus 1.0-SNAPSHOT native (powered by Quarkus 3.23.4) started in 0.283s. Listening on: http://0.0.0.0:8080
+2025-08-14 12:26:52,379 INFO  [io.quarkus] (main) Profile prod activated. 
+2025-08-14 12:26:52,379 INFO  [io.quarkus] (main) Installed features: [agroal, cdi, hibernate-orm, hibernate-orm-panache, jdbc-mariadb, narayana-jta, rest, rest-jackson, smallrye-context-propagation, vertx]
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: k6/single-request.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 1 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=20.96ms min=20.96ms med=20.96ms max=20.96ms p(90)=20.96ms p(95)=20.96ms
+      { expected_response:true }...: avg=20.96ms min=20.96ms med=20.96ms max=20.96ms p(90)=20.96ms p(95)=20.96ms
+    http_req_failed................: 0.00% 0 out of 1
+    http_reqs......................: 1     42.433027/s
+
+    EXECUTION
+    iteration_duration.............: avg=23.37ms min=23.37ms med=23.37ms max=23.37ms p(90)=23.37ms p(95)=23.37ms
+    iterations.....................: 1     42.433027/s
+
+    NETWORK
+    data_received..................: 197 B 8.4 kB/s
+    data_sent......................: 89 B  3.8 kB/s
+
+
+
+
+running (00m00.0s), 0/1 VUs, 1 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.0s/10m0s  1/1 shared iters

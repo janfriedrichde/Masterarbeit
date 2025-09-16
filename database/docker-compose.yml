@@ -1,0 +1,31 @@
+volumes:
+  data:
+
+services:
+  db:
+    image: mariadb:11.7.2-noble
+    container_name: db
+    volumes:
+      - data:/var/lib/mysql/:rw
+      - "init.sql:/docker-entrypoint-initdb.d/init.sql"
+    ports:
+      - target: 3306
+        host_ip: 127.0.0.1
+        published: 3306
+        mode: host
+    environment:
+      - MYSQL_ROOT_PASSWORD=password
+      - MYSQL_USER=db
+      - MYSQL_PASSWORD=password
+      - MYSQL_DATABASE=db
+    restart: always
+
+  adminer:
+    image: adminer:latest
+    container_name: adminer
+    ports:
+      - target: 8080
+        host_ip: 127.0.0.1
+        published: 8010
+        mode: host
+    restart: always
